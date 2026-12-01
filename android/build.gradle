@@ -20,7 +20,7 @@ def getExtOrIntegerDefault(name) {
 }
 
 android {
-  namespace "com.qasimha.checkout"
+  namespace "com.qasimha.reactnative.sdk"
   compileSdk getExtOrIntegerDefault("compileSdkVersion")
 
   defaultConfig {

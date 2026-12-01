@@ -1,4 +1,4 @@
-# @qasimha/react-native-checkout
+# @qasimha/react-native-sdk
 
 New to Qasimha? Start with [Getting started](../../docs/getting-started.md).
 
@@ -57,27 +57,27 @@ Qasimha shared with you; the package is in `mobile/react-native`. See
    npm pack
    ```
 
-   `npm pack` compiles `lib/` and writes `qasimha-react-native-checkout-0.1.0.tgz`. The tarball
-   contains `lib/`, `src/`, `android/`, `ios/` and `QasimhaCheckout.podspec`.
+   `npm pack` compiles `lib/` and writes `qasimha-react-native-sdk-0.1.0.tgz`. The tarball
+   contains `lib/`, `src/`, `android/`, `ios/` and `QasimhaReactNativeSdk.podspec`.
 
 2. Copy the tarball into your app (for example `vendor/`, committed so CI can build) and install it:
 
    ```sh
-   npm install ./vendor/qasimha-react-native-checkout-0.1.0.tgz
+   npm install ./vendor/qasimha-react-native-sdk-0.1.0.tgz
    cd ios && pod install
    ```
 
-   `package.json` then lists `"@qasimha/react-native-checkout": "file:vendor/qasimha-react-native-checkout-0.1.0.tgz"`.
+   `package.json` then lists `"@qasimha/react-native-sdk": "file:vendor/qasimha-react-native-sdk-0.1.0.tgz"`.
 
 Once the package is published to npm:
 
 ```sh
-npm install @qasimha/react-native-checkout
+npm install @qasimha/react-native-sdk
 cd ios && pod install
 ```
 
 Autolinking registers the native module on both platforms: the Android library in `android/` and
-the iOS pod from `QasimhaCheckout.podspec` inside the package. The New Architecture runs it
+the iOS pod from `QasimhaReactNativeSdk.podspec` inside the package. The New Architecture runs it
 through the interop layer; see [New Architecture](#new-architecture).
 
 The [demo app](demo/README.md) depends on the folder itself (`"file:.."`) and has Metro compile
@@ -252,7 +252,7 @@ the optional `cancel` and `language`.
 ```tsx
 import { useEffect } from 'react';
 import { Linking } from 'react-native';
-import { handleReturn, startCheckout } from '@qasimha/react-native-checkout';
+import { handleReturn, startCheckout } from '@qasimha/react-native-sdk';
 
 function useQasimhaReturn() {
   useEffect(() => {
@@ -350,7 +350,7 @@ themselves.
 ## `QasimhaPromo`
 
 ```tsx
-import { QasimhaPromo } from '@qasimha/react-native-checkout';
+import { QasimhaPromo } from '@qasimha/react-native-sdk';
 
 <QasimhaPromo amount={1200} publicKey={publishableKey} lang="ar" textStyle={{ fontSize: 16, color: '#1f2937' }} />
 ```
@@ -456,4 +456,4 @@ npm run build      # lib/ (CommonJS + declarations)
 ```
 
 Native code is compiled by the consuming app. `android/` is a Gradle library module resolved by
-autolinking; `QasimhaCheckout.podspec` is picked up by `pod install`.
+autolinking; `QasimhaReactNativeSdk.podspec` is picked up by `pod install`.

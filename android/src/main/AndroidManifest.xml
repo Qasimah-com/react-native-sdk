@@ -8,7 +8,7 @@
 
   <application>
     <activity
-      android:name="com.qasimha.checkout.QasimhaReturnActivity"
+      android:name="com.qasimha.reactnative.sdk.QasimhaReturnActivity"
       android:exported="true"
       android:excludeFromRecents="true"
       android:noHistory="true"

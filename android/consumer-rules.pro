@@ -1,3 +1,3 @@
--keep class com.qasimha.checkout.QasimhaCheckoutModule { *; }
--keep class com.qasimha.checkout.QasimhaCheckoutPackage { *; }
--keep class com.qasimha.checkout.QasimhaReturnActivity { *; }
+-keep class com.qasimha.reactnative.sdk.QasimhaCheckoutModule { *; }
+-keep class com.qasimha.reactnative.sdk.QasimhaCheckoutPackage { *; }
+-keep class com.qasimha.reactnative.sdk.QasimhaReturnActivity { *; }

@@ -1,6 +1,6 @@
 import React, { useCallback, useEffect, useState } from 'react';
 import { Button, Linking, SafeAreaView, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
-import { QasimhaPromo, handleReturn, startCheckout, type CheckoutResult, type MerchantUrl } from '@qasimha/react-native-checkout';
+import { QasimhaPromo, handleReturn, startCheckout, type CheckoutResult, type MerchantUrl } from '@qasimha/react-native-sdk';
 
 const merchantUrl: MerchantUrl = {
   success: 'myshop://qasimha/return',

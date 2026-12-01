@@ -17,7 +17,7 @@
     "types": ["jest"],
     "baseUrl": ".",
     "paths": {
-      "@qasimha/react-native-checkout": ["./src/index.ts"]
+      "@qasimha/react-native-sdk": ["./src/index.ts"]
     },
     "noEmit": true
   },

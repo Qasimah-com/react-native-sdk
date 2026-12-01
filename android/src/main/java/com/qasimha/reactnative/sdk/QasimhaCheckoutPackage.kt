@@ -1,4 +1,4 @@
-package com.qasimha.checkout
+package com.qasimha.reactnative.sdk
 
 import com.facebook.react.ReactPackage
 import com.facebook.react.bridge.NativeModule

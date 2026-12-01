@@ -1,4 +1,4 @@
-package com.qasimha.checkout
+package com.qasimha.reactnative.sdk
 
 import android.app.Activity
 import android.content.Intent

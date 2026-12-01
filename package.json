@@ -1,5 +1,5 @@
 {
-  "name": "@qasimha/react-native-checkout",
+  "name": "@qasimha/react-native-sdk",
   "version": "0.1.0",
   "description": "React Native checkout module for Qasimha: presents a hosted checkout session in the system browser sheet, reports the outcome, and offers an instalment promo component.",
   "license": "MIT",
@@ -14,7 +14,7 @@
     "android/consumer-rules.pro",
     "android/src",
     "ios",
-    "QasimhaCheckout.podspec",
+    "QasimhaReactNativeSdk.podspec",
     "README.md",
     "CHANGELOG.md",
     "LICENSE"
