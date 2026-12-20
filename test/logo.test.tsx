@@ -24,7 +24,7 @@ describe('QasimhaLogo with react-native-svg installed', () => {
   it('draws the five logotype paths in the brand colours at the logo aspect ratio', () => {
     render(<QasimhaLogo height={32} />);
     const svg = screen.getByTestId('qasimha-logo');
-    expect(svg.props.accessibilityLabel).toBe('0 0 155 64');
+    expect(svg.props.accessibilityLabel).toBe('0 0 155 50.6282');
     const paths = screen.getAllByTestId('qasimha-logo-path');
     expect(paths).toHaveLength(5);
     expect(paths[0]?.props.accessibilityLabel).toMatch(/\|#FD6C43$/);
