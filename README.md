@@ -377,8 +377,8 @@ follows when the plan is flagged Sharia-compliant.
 
 ### Logo
 
-`QasimhaLogo` (`height`, `lang`, `style`) is the official logotype: the coral (`#fd6c43`) pill
-with «قسّمها» in cream, drawn with `react-native-svg` when the app has it. Without it the logo
+`QasimhaLogo` (`height`, `lang`, `style`) is the official logotype: the coral (`#fd6b42`) pill
+with «قسّمها» in white, drawn with `react-native-svg` when the app has it. Without it the logo
 falls back to a coral pill with the wordmark as text (قسّمها, or Qasimha in English). The promo
 uses the same component.
 

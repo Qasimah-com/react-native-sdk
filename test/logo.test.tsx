@@ -27,8 +27,8 @@ describe('QasimhaLogo with react-native-svg installed', () => {
     expect(svg.props.accessibilityLabel).toBe('0 0 155 50.6282');
     const paths = screen.getAllByTestId('qasimha-logo-path');
     expect(paths).toHaveLength(5);
-    expect(paths[0]?.props.accessibilityLabel).toMatch(/\|#FD6C43$/);
-    for (const path of paths.slice(1)) expect(path.props.accessibilityLabel).toMatch(/\|#FFF8F6$/);
+    expect(paths[0]?.props.accessibilityLabel).toMatch(/\|#FD6B42$/);
+    for (const path of paths.slice(1)) expect(path.props.accessibilityLabel).toMatch(/\|#FFFFFF$/);
     expect(LOGO_PATHS).toHaveLength(5);
     expect(screen.queryByTestId('qasimha-logo-pill')).toBeNull();
   });
